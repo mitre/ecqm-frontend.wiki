@@ -35,7 +35,5 @@ Next, from your home directory:
     git clone https://github.com/mitre/ecqm-frontend.git
     cd ecqm-frontend
     npm install
-    npm start
-
-This will start a server that will build the needed assets for the front end. You can kill the server, using `Ctrl-C`, once it has built the assets, as the Go-based server will host all of them for us.
-
+    npm install -g webpack
+    NODE_ENV=production webpack --config ./webpack.production.config.js --progress
